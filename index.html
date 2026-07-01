@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Marquee Ticker — Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="hero">
+    <h1>Text Marquee Ticker</h1>
+    <p>Бесконечная бегущая строка с двойным цветом (из Impossible Foods)</p>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__text text-pink">IMPOSSIBLE</span>
+      <span class="marquee__text text-blue">IMPOSSIBLE</span>
+      <span class="marquee__text text-pink">IMPOSSIBLE</span>
+      <span class="marquee__text text-blue">IMPOSSIBLE</span>
+      <span class="marquee__text text-pink">IMPOSSIBLE</span>
+      <span class="marquee__text text-blue">IMPOSSIBLE</span>
+      <span class="marquee__text text-pink">IMPOSSIBLE</span>
+      <span class="marquee__text text-blue">IMPOSSIBLE</span>
+    </div>
+  </div>
+
+  <div class="marquee marquee--reverse" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__text text-yellow">BURGER</span>
+      <span class="marquee__text text-pink">BURGER</span>
+      <span class="marquee__text text-yellow">BURGER</span>
+      <span class="marquee__text text-pink">BURGER</span>
+      <span class="marquee__text text-yellow">BURGER</span>
+      <span class="marquee__text text-pink">BURGER</span>
+    </div>
+  </div>
+
+  <script src="js/marquee.js"></script>
+</body>
+</html>

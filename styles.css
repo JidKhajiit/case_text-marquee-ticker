@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #0a0a0a; color: #fff; overflow-x: hidden; }
+.hero { padding: 48px 24px 24px; text-align: center; }
+.hero p { color: #a1a1aa; margin-top: 8px; font-size: 0.9rem; }
+.marquee { width: 100%; overflow: hidden; margin: 24px 0; }
+.marquee__track { display: flex; width: max-content; animation: scroll 20s linear infinite; }
+.marquee--reverse .marquee__track { animation-direction: reverse; animation-duration: 25s; }
+.marquee__text { font-size: clamp(3rem, 12vw, 8rem); font-weight: 900; text-transform: uppercase; padding-right: 2rem; white-space: nowrap; letter-spacing: -0.02em; }
+.text-pink { color: #ff6b9d; }
+.text-blue { color: #4dabf7; }
+.text-yellow { color: #ffd43b; text-shadow: 4px 4px #000; }
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track { animation: none; flex-wrap: wrap; justify-content: center; }
+}
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
